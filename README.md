@@ -343,7 +343,7 @@ Ask Me About: FastAPI · PyTorch · Gemini API · Tensorflow
 | 500+ DSA Problems Solved, 250+ Day Coding Streak | LeetCode | Present |
 | 🥇 Rank 1 — CodeBench: HateMirage (Target Identification of Hate Speech Comments) | MIT,Manipal | 2026 |
 | 🥈 Rank 2 — CodeBench: HateMirage (Intent and Implication Generation of Hate Speech Comments) | MIT,Manipal | 2026 |
-| ICPC Amritapuri Regionalist | ICPC | 2026 |
+| ICPC Regionalist ☁️💡🎈 | ICPC | 2026 |
 
 </div>
 
